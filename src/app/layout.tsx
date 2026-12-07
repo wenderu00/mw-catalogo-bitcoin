@@ -6,6 +6,7 @@ import { ThemeScript } from "@/components/ui/theme-toggle";
 import { Toaster } from "@/components/ui/toast";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { MotionProvider } from "@/components/ui/motion-provider";
+import { Clarity } from "@/components/ui/clarity";
 
 const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex-mono" });
 const plexSans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-plex-sans" });
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Toaster />
           </TooltipProvider>
         </MotionProvider>
+        <Clarity id="zpkh0lugqq" dominio="bitcoin.marciowendell.com.br" />
       </body>
     </html>
   );
